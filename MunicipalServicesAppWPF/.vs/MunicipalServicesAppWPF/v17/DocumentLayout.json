@@ -1,0 +1,187 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lab_services_student\\source\\repos\\MunicipalServicesAppWPF\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{85FF7D9A-0491-46CB-A73A-5B192FE84AA8}|MunicipalServicesAppWPF\\MunicipalServicesAppWPF.csproj|c:\\users\\lab_services_student\\source\\repos\\municipalservicesappwpf\\municipalservicesappwpf\\viewissueswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{85FF7D9A-0491-46CB-A73A-5B192FE84AA8}|MunicipalServicesAppWPF\\MunicipalServicesAppWPF.csproj|solutionrelative:municipalservicesappwpf\\viewissueswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85FF7D9A-0491-46CB-A73A-5B192FE84AA8}|MunicipalServicesAppWPF\\MunicipalServicesAppWPF.csproj|c:\\users\\lab_services_student\\source\\repos\\municipalservicesappwpf\\municipalservicesappwpf\\viewissueswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85FF7D9A-0491-46CB-A73A-5B192FE84AA8}|MunicipalServicesAppWPF\\MunicipalServicesAppWPF.csproj|solutionrelative:municipalservicesappwpf\\viewissueswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85FF7D9A-0491-46CB-A73A-5B192FE84AA8}|MunicipalServicesAppWPF\\MunicipalServicesAppWPF.csproj|C:\\Users\\lab_services_student\\source\\repos\\MunicipalServicesAppWPF\\municipalservicesappwpf\\reportissuewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85FF7D9A-0491-46CB-A73A-5B192FE84AA8}|MunicipalServicesAppWPF\\MunicipalServicesAppWPF.csproj|solutionrelative:municipalservicesappwpf\\reportissuewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85FF7D9A-0491-46CB-A73A-5B192FE84AA8}|MunicipalServicesAppWPF\\MunicipalServicesAppWPF.csproj|C:\\Users\\lab_services_student\\source\\repos\\MunicipalServicesAppWPF\\municipalservicesappwpf\\reportissuewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{85FF7D9A-0491-46CB-A73A-5B192FE84AA8}|MunicipalServicesAppWPF\\MunicipalServicesAppWPF.csproj|solutionrelative:municipalservicesappwpf\\reportissuewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85FF7D9A-0491-46CB-A73A-5B192FE84AA8}|MunicipalServicesAppWPF\\MunicipalServicesAppWPF.csproj|c:\\users\\lab_services_student\\source\\repos\\municipalservicesappwpf\\municipalservicesappwpf\\reportissuerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85FF7D9A-0491-46CB-A73A-5B192FE84AA8}|MunicipalServicesAppWPF\\MunicipalServicesAppWPF.csproj|solutionrelative:municipalservicesappwpf\\reportissuerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85FF7D9A-0491-46CB-A73A-5B192FE84AA8}|MunicipalServicesAppWPF\\MunicipalServicesAppWPF.csproj|C:\\Users\\lab_services_student\\source\\repos\\MunicipalServicesAppWPF\\municipalservicesappwpf\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85FF7D9A-0491-46CB-A73A-5B192FE84AA8}|MunicipalServicesAppWPF\\MunicipalServicesAppWPF.csproj|solutionrelative:municipalservicesappwpf\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85FF7D9A-0491-46CB-A73A-5B192FE84AA8}|MunicipalServicesAppWPF\\MunicipalServicesAppWPF.csproj|c:\\users\\lab_services_student\\source\\repos\\municipalservicesappwpf\\municipalservicesappwpf\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{85FF7D9A-0491-46CB-A73A-5B192FE84AA8}|MunicipalServicesAppWPF\\MunicipalServicesAppWPF.csproj|solutionrelative:municipalservicesappwpf\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85FF7D9A-0491-46CB-A73A-5B192FE84AA8}|MunicipalServicesAppWPF\\MunicipalServicesAppWPF.csproj|C:\\Users\\lab_services_student\\source\\repos\\MunicipalServicesAppWPF\\municipalservicesappwpf\\issue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85FF7D9A-0491-46CB-A73A-5B192FE84AA8}|MunicipalServicesAppWPF\\MunicipalServicesAppWPF.csproj|solutionrelative:municipalservicesappwpf\\issue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ViewIssuesWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\MunicipalServicesAppWPF\\MunicipalServicesAppWPF\\ViewIssuesWindow.xaml",
+              "RelativeDocumentMoniker": "MunicipalServicesAppWPF\\ViewIssuesWindow.xaml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\MunicipalServicesAppWPF\\MunicipalServicesAppWPF\\ViewIssuesWindow.xaml",
+              "RelativeToolTip": "MunicipalServicesAppWPF\\ViewIssuesWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-09T08:37:58.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ReportIssueRepository.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\MunicipalServicesAppWPF\\MunicipalServicesAppWPF\\ReportIssueRepository.cs",
+              "RelativeDocumentMoniker": "MunicipalServicesAppWPF\\ReportIssueRepository.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\MunicipalServicesAppWPF\\MunicipalServicesAppWPF\\ReportIssueRepository.cs",
+              "RelativeToolTip": "MunicipalServicesAppWPF\\ReportIssueRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T06:37:21.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ReportIssueWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\MunicipalServicesAppWPF\\MunicipalServicesAppWPF\\ReportIssueWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MunicipalServicesAppWPF\\ReportIssueWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\MunicipalServicesAppWPF\\MunicipalServicesAppWPF\\ReportIssueWindow.xaml.cs",
+              "RelativeToolTip": "MunicipalServicesAppWPF\\ReportIssueWindow.xaml.cs",
+              "ViewState": "AgIAAGIAAADg/v///z8jwFkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T06:45:26.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ReportIssueWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\MunicipalServicesAppWPF\\MunicipalServicesAppWPF\\ReportIssueWindow.xaml",
+              "RelativeDocumentMoniker": "MunicipalServicesAppWPF\\ReportIssueWindow.xaml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\MunicipalServicesAppWPF\\MunicipalServicesAppWPF\\ReportIssueWindow.xaml",
+              "RelativeToolTip": "MunicipalServicesAppWPF\\ReportIssueWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-03T06:44:15.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ViewIssuesWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\MunicipalServicesAppWPF\\MunicipalServicesAppWPF\\ViewIssuesWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MunicipalServicesAppWPF\\ViewIssuesWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\MunicipalServicesAppWPF\\MunicipalServicesAppWPF\\ViewIssuesWindow.xaml.cs",
+              "RelativeToolTip": "MunicipalServicesAppWPF\\ViewIssuesWindow.xaml.cs",
+              "ViewState": "AgIAAA4AAACQmZmZmVkqwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T08:38:53.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\MunicipalServicesAppWPF\\MunicipalServicesAppWPF\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MunicipalServicesAppWPF\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\MunicipalServicesAppWPF\\MunicipalServicesAppWPF\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MunicipalServicesAppWPF\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T06:30:50.801Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\MunicipalServicesAppWPF\\MunicipalServicesAppWPF\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MunicipalServicesAppWPF\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\MunicipalServicesAppWPF\\MunicipalServicesAppWPF\\MainWindow.xaml",
+              "RelativeToolTip": "MunicipalServicesAppWPF\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-03T06:30:51.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Issue.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\MunicipalServicesAppWPF\\MunicipalServicesAppWPF\\Issue.cs",
+              "RelativeDocumentMoniker": "MunicipalServicesAppWPF\\Issue.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\MunicipalServicesAppWPF\\MunicipalServicesAppWPF\\Issue.cs",
+              "RelativeToolTip": "MunicipalServicesAppWPF\\Issue.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T06:31:37.514Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 211,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
